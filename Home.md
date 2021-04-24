@@ -1,5 +1,6 @@
 # CB_QueryDetails
 Webapp that queries Google ChromeosDevices API for details on provided serial number in URL
+## Now with the ability to Disable and Re-enable devices!
 
 Create a new project in https://script.google.com (name it CB_QueryDetails) and add the all files listed here as files in your project. The .html files are of course created with "File/New/HTML file" in the menu. The .gs files are created with "File/New/Script file".
 
