@@ -1,6 +1,8 @@
 # CB_QueryDetails
 Webapp that queries Google ChromeosDevices API for details on provided serial number in URL
 ## Now with the ability to Disable and Re-enable devices!
+## Demo site here
+https://sites.google.com/no-substitute.com/tools/cb-tools/cb_lookup
 
 ## Disable
 ![CB_QueryDetails interface after disabling device](https://drive.google.com/uc?export=download&id=1xdgIdbgC597tLw_Z1y5VinfeW4bq3cbH)
