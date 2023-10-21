@@ -1,13 +1,13 @@
 # CB_QueryDetails
 Webapp that queries Google ChromeosDevices API for details on provided serial number in URL
-## Now with the ability to Disable and Re-enable devices!
+## Now with the ability to Wipe profiles, Powerwash, Disable, Re-enable and Deprovision devices!
 
-# Swedish version with more features!
+# Swedish version!
 I try to keep the English version up to date, but since I develop this for my own needs, the Swedish version often gets the new features and ideas first. Do check it out, as I comment in English, so the code should be fairly easy to understand anyway.
 
 [CB_DeviceDetails can be found over here](https://github.com/NoSubstitute/CB_DeviceDetails)
 
-## Demo site here
+## Demo site for English version here - Demo doesn't have all features!
 https://tools.no-substitute.com/cb-tools/cb_lookup
 
 ## Disable
