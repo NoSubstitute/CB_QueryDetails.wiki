@@ -7,8 +7,9 @@ I try to keep the English version up to date, but since I develop this for my ow
 
 [CB_DeviceDetails can be found over here](https://github.com/NoSubstitute/CB_DeviceDetails)
 
-## Demo site for English version here - Demo doesn't have all features!
+## Demo site for English version here
 https://tools.no-substitute.com/cb-tools/cb_lookup
+<br>Demo doesn't have all features!
 
 ## Disable
 ![CB_QueryDetails interface after disabling device](https://drive.google.com/uc?export=download&id=1xdgIdbgC597tLw_Z1y5VinfeW4bq3cbH)
