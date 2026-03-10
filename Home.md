@@ -1,5 +1,7 @@
 # CB_QueryDetails
 Webapp that queries Google ChromeosDevices API for details on provided serial number in URL
+
+Best used in combination with [CB_LookUp](https://github.com/NoSubstitute/CB_LookUp).
 ## Now with the ability to Wipe profiles, Powerwash, Disable, Re-enable and Deprovision devices!
 
 # Swedish version!
